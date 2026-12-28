@@ -1,0 +1,9 @@
+{
+  "threshold": 0.5,
+  "calibration_samples": 320,
+  "calibration_accepts": 0,
+  "validation_samples": 312,
+  "validation_accepts": 0,
+  "calibration_false_accept_budget": 0.0,
+  "threshold_grid_step": 0.01
+}
